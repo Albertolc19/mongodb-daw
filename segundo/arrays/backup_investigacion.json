@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "6b05de2ad147da9e88cebea4",
+    "materiales": [
+      {
+        "nombre": "Titanio",
+        "prioridad": 4
+      },
+      {
+        "nombre": "Oxígeno",
+        "prioridad": 3
+      }
+    ]
+  }
+]

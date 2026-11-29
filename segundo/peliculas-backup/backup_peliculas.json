@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "6aff1be34806fb432dcebea7",
+    "titulo": "Gladiator",
+    "director": "Ridley Scott",
+    "anyo": 2000,
+    "genero": "Acción",
+    "valoracion": 10
+  },
+  {
+    "_id": "6aff1be34806fb432dcebea6",
+    "titulo": "El Conjuro",
+    "director": "James Wan",
+    "anyo": 2013,
+    "genero": "Terror",
+    "valoracion": 9
+  },
+  {
+    "_id": "6aff1be34806fb432dcebea5",
+    "titulo": "Titanic",
+    "director": "James Cameron",
+    "anyo": 1997,
+    "genero": "Romance",
+    "valoracion": 9
+  },
+  {
+    "_id": "6aff1be34806fb432dcebea4",
+    "titulo": "Interestelar",
+    "director": "Christopher Nolan",
+    "anyo": 2014,
+    "genero": "Ciencia ficción",
+    "valoracion": 10,
+    "visualizaciones": 2
+  }
+]
